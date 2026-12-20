@@ -1,0 +1,29 @@
+services:
+  rag:
+    pull_policy: never
+    image: dockerrag:latest
+    container_name: dockerrag
+    hostname: dockerrag
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./.env
+    environment:
+      - PORT=8000
+    develop:
+      watch:
+        - action: sync+restart
+          path: .
+          target: /app
+          ignore:
+            - .venv/
+            - __pycache__/
+            - .git/
+            - "*.pdf"
+        - action: rebuild
+          path: ./uv.lock
