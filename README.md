@@ -22,7 +22,7 @@
 
 ## Sobre o Projeto
 
-O **Agent-RAG** é um assistente de Recursos Humanos desenvolvido para responder dúvidas sobre políticas internas (férias, home office e normas administrativas) utilizando **exclusivamente** os documentos indexados. O objetivo é demonstrar arquitetura RAG, prevenção de alucinações, busca vetorial e empacotamento em container para portfólio e vagas de estágio em Engenharia de Software.
+O **Agent-RAG** é um assistente de Recursos Humanos desenvolvido para responder dúvidas sobre políticas internas (férias, home office e normas administrativas) utilizando **exclusivamente** os documentos indexados. O objetivo é demonstrar arquitetura RAG, prevenção de alucinações, busca vetorial e empacotamento em container para portfólio 
 
 ## Técnicas Aplicadas
 
