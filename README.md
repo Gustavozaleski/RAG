@@ -1,7 +1,5 @@
 <div align="center">
-  <!-- Troque URL_DO_GIF_DE_ROBO por um link direto (.gif/.webp) de uma fonte externa ou asset publicado -->
-  <img src="https://raw.githubusercontent.com/SEU_USUARIO/Agent-RAG/main/assets/robot.gif" alt="Robô assistente IA animado" width="180" />
-
+  
   <h1>Agent-RAG — Assistente de RH</h1>
   <p>
     <strong>Assistente virtual baseado em RAG (Retrieval-Augmented Generation) para consulta de políticas internas com foco em respostas fiéis ao contexto e redução de alucinações.</strong>
